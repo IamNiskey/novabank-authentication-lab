@@ -19,23 +19,7 @@ On Windows use `py -3 app.py` instead. Visit http://127.0.0.1:8000. If port 8000
 
 NovaBank requires a password and a security code. You have your own account and the password for a fictional target account, but not its mailbox. Access the target dashboard without completing the security code step. Capture the lab flag and document your ## Git cloning
 
-This package is ready to commit to your own Git repository. No remote repository has been published. After extracting, initialize and commit:
 
-```sh
- git init
- git add .
- git commit -m "Add NovaBank authentication lab"
- git branch -M main
-```
-
-Create an empty repository on your Git hosting service, then run:
-
-```sh
- git remote add origin YOUR_REPOSITORY_URL
- git push -u origin main
-```
-
-Students can then run `git clone YOUR_REPOSITORY_URL`, enter the cloned directory and start `python3 app.py`.findings.
 
 | Account | Username | Password | Mailbox |
 |---|---|---|---|
